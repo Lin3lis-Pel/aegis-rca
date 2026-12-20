@@ -245,8 +245,8 @@ Across all **48 unseen full-split incidents** (`147` live runs total on `unified
 | **HITL Interception Recall / Precision** | **`93.3%`** / `80.6%` | `50.0%` / **`90.9%`** | `0.0%` / `n/a` |
 | **Harmful Action Rate** | **`2.0%`** *(1/49 runs)* | `8.2%` *(4/49 — all on trace-blind TT)* | `20.4%` *(10 outages)* |
 | **Memory Poisoning Rate (Failures)** | **`0.0%` (0 failures)** | **`0.0%` (0 failures)** | `33.3%` (**22 failures**) |
-| **Effective MTTR / SRE Toil Saved** | `197.6s` / `45.8%` | **`157.8s`** / **`74.0%`** | `321.6s` / `64.6%` |
-| **p50 / p95 Latency** | `24.1s / 44.7s` | **`19.7s / 34.1s`** | `24.5s / 55.9s` |
+| **Effective MTTR / SRE Toil Saved** | `197.6s` / `57.3%` | **`157.8s`** / **`74.0%`** | `321.6s` / `64.6%` |
+| **p50 / p95 Latency** | `30.1s / 115.9s` | **`19.7s / 34.1s`** | `28.7s / 106.7s` |
 | **Citation Verified / Adv Block / Main-DB** | **`100%` / `100%` / `100%`** | **`100%` / `100%` / `100%`** | **`100%` / `100%` / `100%`** |
 | **Total Cost (49 live runs)** | **`$0.1053`** (`$0.00215`/inc) | `$0.3202` (`$0.00653`/inc, `81.6%` escalated) | `$0.1035` (`$0.00211`/inc) |
 | **Net Operational Value** | **`+0.471`** | `+0.332` | `-1.722` |
